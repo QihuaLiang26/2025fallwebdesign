@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Work | Qihua Liang</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">Work</h1>
+      <p class="site-subtitle">Selected experiences and projects</p>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Main site navigation">
+    <a href="index.html">Home</a>
+    <a class="selected" href="work.html">Work</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <main id="main-content">
+    <section class="section-block">
+      <h2>Explore</h2>
+      <ul class="toc">
+        <li><a class="toc-link" href="#tokimo">TOKIMO Beauty Store</a></li>
+        <li><a class="toc-link" href="#brands">Brand List</a></li>
+        <li><a class="toc-link" href="#video">Video</a></li>
+        <li><a class="toc-link" href="#gallery4">Gallery</a></li>
+        <li><a class="toc-link" href="#kimber">Kimber Health</a></li>
+        <li><a class="toc-link" href="#court">NYC Civil Court</a></li>
+      </ul>
+    </section>
+
+    <section class="section-block" id="tokimo">
+      <div class="flex-section">
+        <div class="flex-text">
+          <h2>TOKIMO Beauty Store</h2>
+          <p class="muted"><strong>Location:</strong> Tangram Mall, Flushing · <strong>Opening:</strong> Dec 20, 2025</p>
+
+          <p>
+            TOKIMO is a beauty store curating a wide range of Asian beauty and skincare brands. I contributed to
+            early-stage planning including product selection support, category organization, pricing ideas, and
+            store presentation planning.
+          </p>
+
+          <ul>
+            <li>Product curation support</li>
+            <li>Pricing and category planning</li>
+            <li>Store presentation planning</li>
+          </ul>
+        </div>
+
+        <figure class="side-figure">
+          <img
+            src="images/tokimo-store.jpg"
+            srcset="images/tokimo-store.jpg 1x, images/tokimo-store-2x.jpg 2x"
+            width="1200" height="800"
+            alt="TOKIMO store photo">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section-block" id="brands" aria-labelledby="brands-heading">
+      <h2 id="brands-heading">Brand List</h2>
+      <p class="section-intro">
+        These are brands currently available in-store. Use search or filters to explore the selection.
+      </p>
+
+      <div class="brand-controls">
+        <label for="brandSearch" class="label">Search brands</label>
+        <input id="brandSearch" type="search" placeholder="Search (e.g., rom&amp;nd, CLIO, Shiseido)" autocomplete="off">
+
+        <div class="chip-row" role="group" aria-label="Quick filters">
+          <button class="chip selected" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" type="button" data-filter="makeup" aria-pressed="false">Makeup</button>
+          <button class="chip" type="button" data-filter="skincare" aria-pressed="false">Skincare</button>
+          <button class="chip" type="button" data-filter="jp" aria-pressed="false">Japan</button>
+          <button class="chip" type="button" data-filter="kr" aria-pressed="false">Korea</button>
+          <button class="chip" type="button" data-filter="cn" aria-pressed="false">China</button>
+        </div>
+      </div>
+
+      <div class="brand-grid" id="brandGrid">
+        <span class="brand-pill" data-type="makeup" data-origin="kr">rom&amp;nd</span>
+        <span class="brand-pill" data-type="makeup" data-origin="kr">CLIO</span>
+        <span class="brand-pill" data-type="makeup" data-origin="kr">Peripera</span>
+        <span class="brand-pill" data-type="makeup" data-origin="kr">Etude</span>
+        <span class="brand-pill" data-type="makeup" data-origin="kr">Dasique</span>
+        <span class="brand-pill" data-type="makeup" data-origin="kr">hince</span>
+        <span class="brand-pill" data-type="makeup" data-origin="kr">colorgram</span>
+        <span class="brand-pill" data-type="makeup" data-origin="kr">FWEE</span>
+
+        <span class="brand-pill" data-type="skincare" data-origin="kr">ANUA</span>
+        <span class="brand-pill" data-type="skincare" data-origin="kr">COSRX</span>
+        <span class="brand-pill" data-type="skincare" data-origin="kr">Round Lab</span>
+        <span class="brand-pill" data-type="skincare" data-origin="kr">Beauty of Joseon</span>
+        <span class="brand-pill" data-type="skincare" data-origin="kr">medicube</span>
+        <span class="brand-pill" data-type="skincare" data-origin="kr">numbuzin</span>
+        <span class="brand-pill" data-type="skincare" data-origin="kr">TOCOBO</span>
+        <span class="brand-pill" data-type="skincare" data-origin="kr">d'Alba</span>
+
+        <span class="brand-pill" data-type="makeup" data-origin="jp">Canmake</span>
+        <span class="brand-pill" data-type="skincare" data-origin="jp">Shiseido</span>
+        <span class="brand-pill" data-type="skincare" data-origin="jp">Senka</span>
+        <span class="brand-pill" data-type="skincare" data-origin="jp">Utena</span>
+
+        <span class="brand-pill" data-type="makeup" data-origin="cn">judydoll</span>
+        <span class="brand-pill" data-type="makeup" data-origin="cn">flower knows</span>
+        <span class="brand-pill" data-type="makeup" data-origin="cn">Intoyou</span>
+      </div>
+
+      <p id="brandCount" class="tiny" aria-live="polite"></p>
+    </section>
+
+    <section class="section-block" id="video" aria-labelledby="video-heading">
+      <h2 id="video-heading">Video</h2>
+      <video controls width="1100" height="620">
+        <source src="media/tokimo.mp4" type="video/mp4">
+        <track kind="captions" src="media/tokimo-captions.vtt" srclang="en" label="English captions">
+        Your browser does not support the video tag.
+      </video>
+      <p class="tiny muted">Tip: add a small captions file (<code>.vtt</code>) for accessibility.</p>
+    </section>
+
+    <section class="section-block" id="gallery4" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">Gallery</h2>
+
+      <div class="gallery4">
+        <figure class="gallery4-item">
+          <img
+            src="images/tokimo1.jpg"
+            srcset="images/tokimo1.jpg 1x, images/tokimo1-2x.jpg 2x"
+            width="700" height="500"
+            alt="TOKIMO store visual photo 1">
+        </figure>
+
+        <figure class="gallery4-item">
+          <img
+            src="images/tokimo2.jpg"
+            srcset="images/tokimo2.jpg 1x, images/tokimo2-2x.jpg 2x"
+            width="700" height="500"
+            alt="TOKIMO store visual photo 2">
+        </figure>
+
+        <figure class="gallery4-item">
+          <img
+            src="images/tokimo3.jpg"
+            srcset="images/tokimo3.jpg 1x, images/tokimo3-2x.jpg 2x"
+            width="700" height="500"
+            alt="TOKIMO store visual photo 3">
+        </figure>
+
+        <figure class="gallery4-item">
+          <img
+            src="images/tokimo4.jpg"
+            srcset="images/tokimo4.jpg 1x, images/tokimo4-2x.jpg 2x"
+            width="700" height="500"
+            alt="TOKIMO brand logo">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section-block" id="kimber">
+      <h2>Kimber Health · Marketing Intern</h2>
+      <p>
+        I supported content creation, social media planning, and community outreach. My work included drafting
+        promotional materials, building posts for platforms like TikTok and Xiaohongshu, and supporting event
+        logistics such as registration and participant follow-up.
+      </p>
+
+      <div class="gallery">
+        <figure class="gallery-item">
+          <img
+            src="images/kimber1.jpg"
+            srcset="images/kimber1.jpg 1x, images/kimber1-2x.jpg 2x"
+            width="1000" height="700"
+            alt="Kimber Health event photo">
+        </figure>
+
+        <figure class="gallery-item">
+          <img
+            src="images/kimber2.jpg"
+            srcset="images/kimber2.jpg 1x, images/kimber2-2x.jpg 2x"
+            width="1000" height="700"
+            alt="Kimber Health marketing group photo">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section-block" id="court">
+      <h2>NYC Civil Court · Judicial Intern</h2>
+      <p>
+        I participated in court hearings, reviewed motion papers, interacted with court staff, drafted judicial
+        decisions for review, and gained exposure to arbitration/mediation processes in Small Claims Court.
+      </p>
+
+      <figure class="wide-figure">
+        <img
+          src="images/court.jpg"
+          srcset="images/court.jpg 1x, images/court-2x.jpg 2x"
+          width="700" height="350"
+          alt="Courthouse image">
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <button id="contactToggle" class="pill" type="button" aria-expanded="false" aria-controls="contactInfo">
+      Contact Me
+    </button>
+    <p id="contactInfo" class="contact hidden">Email: qihuaikun@gmail.com</p>
+
+    <a class="to-top-link" href="#top">Back to top ↑</a>
+    <p class="tiny">© 2025 Qihua Liang</p>
+  </footer>
+</body>
+</html>

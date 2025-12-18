@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Qihua Liang | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">Qihua Liang</h1>
+      <p class="site-subtitle">Media, Culture &amp; Communication at NYU</p>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Main site navigation">
+    <a class="selected" href="index.html">Home</a>
+    <a href="work.html">Work</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="section-block hero">
+      <div class="hero-text">
+        <h2>Hi, I’m Qihua Liang.</h2>
+        <p>
+          I’m a Media, Culture, and Communication student at NYU. I’m interested in beauty, media, and consumer-focused work, and I enjoy projects that are creative, practical, and connected to real people. I like learning by doing and working on things that feel tangible rather than abstract.
+        </p>
+
+        <div class="button-row">
+          <a class="btn" href="work.html">View Work</a>
+          <a class="btn secondary" href="about.html">About Me</a>
+        </div>
+      </div>
+
+      <figure class="hero-figure">
+        <img
+          src="images/hero-qihua.jpg"
+          srcset="images/hero-qihua.jpg 1x, images/hero-qihua-2x.jpg 2x"
+          width="1200" height="800"
+          alt="Photo of Qihua Liang">
+      </figure>
+    </section>
+
+    <section class="section-block" aria-labelledby="highlights-heading">
+      <h2 id="highlights-heading">Highlights</h2>
+      <p class="tiny muted">Tip: click a card (or press Enter/Space) to expand details.</p>
+
+      <div class="card-row">
+        <article
+          class="info-card"
+          tabindex="0"
+          role="button"
+          aria-expanded="false"
+          aria-controls="kimberDetails"
+        >
+          <figure class="card-media">
+            <img
+              src="images/kimber.jpg"
+              srcset="images/kimber.jpg 1x, images/kimber-2x.jpg 2x"
+              width="900" height="600"
+              alt="Kimber Health internship and events">
+          </figure>
+          <h3>Kimber Health · Marketing Intern</h3>
+          <p class="card-summary">Social content, outreach, and event support.</p>
+          <div id="kimberDetails" class="card-details" hidden>
+            <ul>
+              <li>Planned and drafted promotional materials across platforms.</li>
+              <li>Supported registrations, participant follow-up, and coordination.</li>
+              <li>Contributed to market research and team organization.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article
+          class="info-card"
+          tabindex="0"
+          role="button"
+          aria-expanded="false"
+          aria-controls="courtDetails"
+        >
+          <figure class="card-media">
+            <img
+              src="images/court.jpg"
+              srcset="images/court.jpg 1x, images/court-2x.jpg 2x"
+              width="900" height="600"
+              alt="A courthouse exterior">
+          </figure>
+          <h3>NYC Civil Court · Judicial Intern</h3>
+          <p class="card-summary">Research, hearings, drafting, and mediation exposure.</p>
+          <div id="courtDetails" class="card-details" hidden>
+            <ul>
+              <li>Reviewed motion papers and participated in hearings.</li>
+              <li>Drafted decisions for judge review and supported court operations.</li>
+              <li>Exposure to Small Claims arbitration/mediation workflows.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article
+          class="info-card"
+          tabindex="0"
+          role="button"
+          aria-expanded="false"
+          aria-controls="astroDetails"
+        >
+          <figure class="card-media">
+            <img
+              src="images/astronomy.jpg"
+              srcset="images/astronomy.jpg 1x, images/astronomy-2x.jpg 2x"
+              width="900" height="600"
+              alt="Astronomy club event photo">
+          </figure>
+          <h3>Astronomy Club · Academic Mentor</h3>
+          <p class="card-summary">Led learning sessions for younger students.</p>
+          <div id="astroDetails" class="card-details" hidden>
+            <ul>
+              <li>Designed activities to support curiosity and learning habits.</li>
+              <li>Guided elementary students through astronomy topics and projects.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="ice-heading">
+      <h2 id="ice-heading">Icebreaker Questions</h2>
+      <p class="section-intro">A quick way to start a friendly conversation.</p>
+
+      <div class="ice-ui">
+        <button class="btn" id="iceBtn" type="button">Generate a question</button>
+        <p id="iceText" class="ice-text">Click to generate a question.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <button id="contactToggle" class="pill" type="button" aria-expanded="false" aria-controls="contactInfo">
+      Contact Me
+    </button>
+    <p id="contactInfo" class="contact hidden">Email: qihuaikun@gmail.com</p>
+
+    <a class="to-top-link" href="#top">Back to top ↑</a>
+    <p class="tiny">© 2025 Qihua Liang</p>
+  </footer>
+</body>
+</html>

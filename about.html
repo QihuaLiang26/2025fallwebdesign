@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>About | Qihua Liang</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">About</h1>
+      <p class="site-subtitle">Skills, interests, and how I work</p>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Main site navigation">
+    <a href="index.html">Home</a>
+    <a href="work.html">Work</a>
+    <a class="selected" href="about.html">About</a>
+  </nav>
+
+  <main id="main-content">
+    <section class="section-block">
+      <div class="flex-section">
+        <div class="flex-text">
+          <h2>Bio</h2>
+          <p>
+            I’m Qihua Liang, a Media, Culture, and Communication student at NYU. I’m interested in beauty, media, and consumer brands, especially work that connects creative ideas with real-world execution.
+            My interests come from both personal experience and hands-on projects. I enjoy working on content, research, and creative work, and I’m especially drawn to areas where culture, aesthetics, and everyday life intersect. I’m still exploring different paths, but I value thoughtful, grounded work and learning through collaboration and practice.
+          </p>
+
+          <h3>Skills</h3>
+          <ul class="skill-list">
+            <li>Social content planning (short-form, platform strategy, community outreach)</li>
+            <li>Event coordination mindset (timeline, registration, follow-up)</li>
+            <li>Visual storytelling (clean layout, tone, presentation)</li>
+            <li>Market research and structured project organization</li>
+          </ul>
+        </div>
+
+        <figure class="side-figure">
+          <img
+            src="images/profile.jpg"
+            srcset="images/profile.jpg 1x, images/profile-2x.jpg 2x"
+            width="1200" height="800"
+            alt="Portrait photo of Qihua Liang">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="hobbies-heading">
+      <h2 id="hobbies-heading">Interests</h2>
+
+      <div class="gallery">
+        <figure class="gallery-item">
+          <img
+            src="images/hobby-piano.jpg"
+            srcset="images/hobby-piano.jpg 1x, images/hobby-piano-2x.jpg 2x"
+            width="1000" height="700"
+            alt="Qihua playing piano">
+        </figure>
+
+        <figure class="gallery-item">
+          <img
+            src="images/hobby-art.jpg"
+            srcset="images/hobby-art.jpg 1x, images/hobby-art-2x.jpg 2x"
+            width="1000" height="700"
+            alt="Qihua’s drawing">
+        </figure>
+
+        <figure class="gallery-item">
+          <img
+            src="images/hobby-astronomy.jpg"
+            srcset="images/hobby-astronomy.jpg 1x, images/hobby-astronomy-2x.jpg 2x"
+            width="1000" height="700"
+            alt="Astronomy-related photo">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section-block" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">FAQ</h2>
+
+      <div class="accordion">
+        <div class="acc-item">
+          <button
+            id="acc-btn-1"
+            class="acc-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="acc-panel-1"
+          >
+            What makes me good on a team?
+          </button>
+          <div
+            id="acc-panel-1"
+            class="acc-panel"
+            role="region"
+            aria-labelledby="acc-btn-1"
+            hidden
+          >
+            <p>
+              I’m structured and reliable: I clarify goals early, keep timelines organized, and follow through.
+              I’m also comfortable taking feedback and refining work quickly.
+            </p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button
+            id="acc-btn-2"
+            class="acc-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="acc-panel-2"
+          >
+            How do I approach a project from start to finish?
+          </button>
+          <div
+            id="acc-panel-2"
+            class="acc-panel"
+            role="region"
+            aria-labelledby="acc-btn-2"
+            hidden
+          >
+            <p>
+              I start by defining the audience and success metric, then map a simple plan (what, when, who),
+              and execute in small deliverables—so the work stays measurable and easy to improve.
+            </p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button
+            id="acc-btn-3"
+            class="acc-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="acc-panel-3"
+          >
+            What kind of roles am I looking for?
+          </button>
+          <div
+            id="acc-panel-3"
+            class="acc-panel"
+            role="region"
+            aria-labelledby="acc-btn-3"
+            hidden
+          >
+            <p>
+              Marketing, brand, and social media roles—especially in beauty or consumer products—where I can
+              combine creative content with real operational execution.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Message Me</h2>
+
+      <form
+        id="contactForm"
+        class="contact-form"
+        action="https://formspree.io/f/mgvggakw"
+        method="POST"
+      >
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button class="btn" type="submit">Send</button>
+        <p id="formMessage" class="tiny" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <button id="contactToggle" class="pill" type="button" aria-expanded="false" aria-controls="contactInfo">
+      Contact Me
+    </button>
+    <p id="contactInfo" class="contact hidden">Email: qihuaikun@gmail.com</p>
+
+    <a class="to-top-link" href="#top">Back to top ↑</a>
+    <p class="tiny">© 2025 Qihua Liang</p>
+  </footer>
+</body>
+</html>
